@@ -1,0 +1,27 @@
+{
+  "name": "ba-template-server",
+  "version": "1.0.0",
+  "description": "MCP server cung cấp template & rule chuẩn cho team BA/PO",
+  "type": "module",
+  "bin": {
+    "ba-template-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "start": "node build/index.js",
+    "dev": "tsc --watch",
+    "inspect": "npx @modelcontextprotocol/inspector node build/index.js"
+  },
+  "files": [
+    "build",
+    "data"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}

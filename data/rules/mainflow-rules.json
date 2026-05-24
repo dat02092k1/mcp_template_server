@@ -1,0 +1,33 @@
+{
+  "version": "v2",
+  "description": "Bộ rule chuẩn cho bảng Main Flow / Alternative Flow trong URD Detail",
+  "rules": [
+    {
+      "stt": 24,
+      "id": "MF-001",
+      "category": "Cấu trúc bảng",
+      "title": "Đánh số bước tuần tự",
+      "content": "Mỗi bước trong Main Flow phải được đánh số tuần tự 1, 2, 3... Không nhảy số, không trùng số.",
+      "example_good": "1, 2, 3, 4",
+      "example_bad": "1, 2, 2a, 4"
+    },
+    {
+      "stt": 25,
+      "id": "MF-002",
+      "category": "Tác nhân",
+      "title": "Mỗi bước chỉ một tác nhân",
+      "content": "Mỗi bước chỉ mô tả hành động của đúng một tác nhân (người dùng HOẶC hệ thống), không gộp hành động của nhiều tác nhân vào cùng một bước.",
+      "example_good": "Bước 1: Người dùng nhấn nút Đăng nhập | Bước 2: Hệ thống kiểm tra thông tin",
+      "example_bad": "Bước 1: Người dùng nhấn Đăng nhập và hệ thống kiểm tra"
+    },
+    {
+      "stt": 26,
+      "id": "MF-003",
+      "category": "Business Rule",
+      "title": "Ghi đầy đủ nội dung BR",
+      "content": "Cột Quy tắc nghiệp vụ phải ghi đầy đủ nội dung của Business Rule, KHÔNG chỉ reference BR ID. Người đọc phải hiểu được rule mà không cần tra cứu file khác.",
+      "example_good": "BR-05: Số tiền phải lớn hơn 0 và nhỏ hơn hạn mức 500 triệu/giao dịch",
+      "example_bad": "Áp dụng BR-05"
+    }
+  ]
+}

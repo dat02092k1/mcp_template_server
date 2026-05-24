@@ -1,0 +1,18 @@
+{
+  "version": "v1",
+  "description": "Quy tắc đặt tên màn hình (Screen ID) theo project",
+  "conventions": [
+    {
+      "project": "VDS-Card",
+      "fullName": "VDS Thẻ (Agribank Plus)",
+      "pattern": "S## hoặc MH##",
+      "description": "Màn hình đánh số tuần tự theo luồng: S01 (khởi tạo), S02 (truy vấn), S03 (xác nhận), S04 (kết quả).",
+      "examples": [
+        { "id": "S01", "name": "Màn hình khởi tạo phát hành thẻ" },
+        { "id": "S02", "name": "Màn hình truy vấn thông tin" },
+        { "id": "S03", "name": "Màn hình xác nhận" },
+        { "id": "S04", "name": "Màn hình kết quả" }
+      ]
+    }
+  ]
+}
